@@ -365,7 +365,7 @@ export default function SeatSelection() {
   const navigate = useNavigate()
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/seats')
+    fetch('https://slot-booking-main.onrender.com/api/seats')
       .then(res => res.json())
       .then(data => { setSeats(data); setLoading(false) })
       .catch(() => setLoading(false))

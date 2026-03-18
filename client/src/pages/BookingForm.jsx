@@ -22,7 +22,7 @@ export default function BookingForm() {
     if (Object.keys(e).length) { setErrors(e); return }
 
     try {
-      const res = await fetch('http://localhost:5000/api/seats/book', {
+      const res = await fetch('https://slot-booking-main.onrender.com/api/seats/book', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
